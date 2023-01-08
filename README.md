@@ -19,3 +19,6 @@ samples, guidance on mobile development, and a full API reference.
 
 ### 2023-01-05
 - Harden the dependency version so the two paths can no longer disagree.
+
+### 2023-01-08
+- Rework the retry ladder so the slow path is only taken when it is needed.
