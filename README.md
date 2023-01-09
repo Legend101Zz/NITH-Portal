@@ -22,3 +22,7 @@ samples, guidance on mobile development, and a full API reference.
 
 ### 2023-01-08
 - Rework the retry ladder so the slow path is only taken when it is needed.
+
+### 2023-01-09
+- Validate the write path so the two paths can no longer disagree.
+- Guard the null check so a stale cache cannot outlive its source.
