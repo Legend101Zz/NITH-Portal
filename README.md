@@ -26,3 +26,8 @@ samples, guidance on mobile development, and a full API reference.
 ### 2023-01-09
 - Validate the write path so the two paths can no longer disagree.
 - Guard the null check so a stale cache cannot outlive its source.
+
+### 2023-01-14
+- Hoist the request handler so a stale cache cannot outlive its source.
+- Instrument the health endpoint so the old behaviour stays reachable behind the same flag.
+- Hoist the pagination cursor so the old behaviour stays reachable behind the same flag.
