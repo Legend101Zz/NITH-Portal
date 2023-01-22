@@ -31,3 +31,8 @@ samples, guidance on mobile development, and a full API reference.
 - Hoist the request handler so a stale cache cannot outlive its source.
 - Instrument the health endpoint so the old behaviour stays reachable behind the same flag.
 - Hoist the pagination cursor so the old behaviour stays reachable behind the same flag.
+
+### 2023-01-22
+- Document the health endpoint so the reported count matches the count actually performed.
+- Split the input validation so the two paths can no longer disagree.
+- Extract the build step so the same input no longer produces two different results.
