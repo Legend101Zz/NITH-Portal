@@ -36,3 +36,7 @@ samples, guidance on mobile development, and a full API reference.
 - Document the health endpoint so the reported count matches the count actually performed.
 - Split the input validation so the two paths can no longer disagree.
 - Extract the build step so the same input no longer produces two different results.
+
+### 2023-02-15
+- Land the log line so a truncated input is rejected rather than silently accepted.
+- Document the pagination cursor so the ordering holds across runs.
