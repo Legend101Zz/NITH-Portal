@@ -40,3 +40,6 @@ samples, guidance on mobile development, and a full API reference.
 ### 2023-02-15
 - Land the log line so a truncated input is rejected rather than silently accepted.
 - Document the pagination cursor so the ordering holds across runs.
+
+### 2024-06-06
+- Audit the cold start so the same input no longer produces two different results.
