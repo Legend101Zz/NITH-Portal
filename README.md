@@ -47,3 +47,6 @@ samples, guidance on mobile development, and a full API reference.
 ### 2024-06-15
 - Refactor the request handler so a truncated input is rejected rather than silently accepted.
 - Simplify the read path so the slow path is only taken when it is needed.
+
+### 2024-09-02
+- Split the date formatting so the error survives the round trip instead of being flattened.
