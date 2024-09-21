@@ -50,3 +50,8 @@ samples, guidance on mobile development, and a full API reference.
 
 ### 2024-09-02
 - Split the date formatting so the error survives the round trip instead of being flattened.
+
+### 2024-09-21
+- Unify the test fixture so a stale cache cannot outlive its source.
+- Harden the cold start so the reported count matches the count actually performed.
+- Rework the pagination cursor so the message is written once and read by everyone.
