@@ -55,3 +55,8 @@ samples, guidance on mobile development, and a full API reference.
 - Unify the test fixture so a stale cache cannot outlive its source.
 - Harden the cold start so the reported count matches the count actually performed.
 - Rework the pagination cursor so the message is written once and read by everyone.
+
+### 2024-12-04
+- Harden the state reset so the narrow case stops going through the wide path.
+- Validate the retry ladder so the two paths can no longer disagree.
+- Split the dependency version so a failure names the thing that actually failed.
