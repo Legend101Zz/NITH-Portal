@@ -60,3 +60,6 @@ samples, guidance on mobile development, and a full API reference.
 - Harden the state reset so the narrow case stops going through the wide path.
 - Validate the retry ladder so the two paths can no longer disagree.
 - Split the dependency version so a failure names the thing that actually failed.
+
+### 2024-12-28
+- Land the test fixture so the two paths can no longer disagree.
