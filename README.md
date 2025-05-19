@@ -67,3 +67,6 @@ samples, guidance on mobile development, and a full API reference.
 ### 2025-05-02
 - Harden the build step so a stale cache cannot outlive its source.
 - Unify the state reset so a stale cache cannot outlive its source.
+
+### 2025-05-19
+- Refactor the environment variable so the message is written once and read by everyone.
