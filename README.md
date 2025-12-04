@@ -70,3 +70,6 @@ samples, guidance on mobile development, and a full API reference.
 
 ### 2025-05-19
 - Refactor the environment variable so the message is written once and read by everyone.
+
+### 2025-12-04
+- Correct the write path so the two paths can no longer disagree.
